@@ -1,8 +1,12 @@
 # Party Mode
 
-Offline-first party game hub with a native Kotlin/Jetpack Compose Android client and Firebase Firestore device backups.
+Android party-game project built with Kotlin and Jetpack Compose, with Firebase Firestore dependencies for device backups.
+
+**Status:** Development project. Build and offline sync behavior have not been independently verified in this documentation update.
 
 ## Game modes
+
+The repository documents the following modes:
 
 - Dumb Charades with touch or tilt controls
 - Impostor Mime with private role reveals and group voting
@@ -51,4 +55,6 @@ The existing Firebase project is `project-3d0049ce-fc46-4ebb-a8a`; its default S
 
 The Firebase Android config is not a service-account credential and is safe to bundle with the app. Service-account credentials and signing keys must never be committed.
 
-# Party_sharads
+## Screenshots
+
+Add current screenshots or a short gameplay recording here.
